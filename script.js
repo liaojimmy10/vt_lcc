@@ -19,12 +19,12 @@
    ========================================================= */
 const VIDEOS = [
   { type:"yt", id:"9EDGN0qlvYQ", tag:"自我介紹",
-    title:"自我介紹 - 本音",
-    desc:"綽號、個性、學經歷、遊戲小插曲" },
+    title:"自我介紹 - 本音 - 01",
+    desc:"綽號、個性、學經歷、遊戲" },
 
   { type:"yt", id:"cLKKJbj2W5I", tag:"自我介紹",
-    title:"自我介紹 - 擬音",
-    desc:"同一段自我介紹，換成擬音的聲線" },
+    title:"自我介紹 - 本音 - 02",
+    desc:"開台方向" },
 
   { type:"yt", id:"Y9oftrjERn0", tag:"遊戲",
     title:"Valorant 搞笑日常",
@@ -32,7 +32,7 @@ const VIDEOS = [
 
   { type:"yt", id:"9WHVnn0Bvj8", tag:"雜談",
     title:"模擬雜談：澳洲留學那兩年",
-    desc:"申請退學、被搭訕（結果是⋯）" },
+    desc:"申請退學、被搭訕（結果⋯）" },
 
   { type:"yt", id:"LWTBrw22Ig4", tag:"唱歌",
     title:"當你（清唱版）",
@@ -50,34 +50,35 @@ const VIDEOS = [
     title:"Movie Star",
     desc:"自學的舞蹈翻跳 第二彈" },
 
-  { type:"drive", id:"1lX2BMnTaEiByrhiPQPu3_t5hzSTG60aZ", tag:"繪圖",
-    cover:"https://drive.google.com/thumbnail?id=1lX2BMnTaEiByrhiPQPu3_t5hzSTG60aZ&sz=w800",
+  { type:"drive", id:"1dvtGXS_Yx_f9DsvvlpJ8BxG3BJMMbUjU", tag:"繪圖",
+    cover:"https://drive.google.com/thumbnail?id=1dvtGXS_Yx_f9DsvvlpJ8BxG3BJMMbUjU&sz=w800",
     ratio:"3/4",
-    title:"Q版人物抱著鯊魚",
+    title:"賺大錢",
     desc:"第一次用 iPad 手繪的圖片" },
-
-  { type:"drive", id:"1pexvbQyTp21f7gZ8XBTPbBqSqZCO30E8", tag:"繪圖",
-    cover:"https://drive.google.com/thumbnail?id=1pexvbQyTp21f7gZ8XBTPbBqSqZCO30E8&sz=w800",
-    ratio:"3/4",
-    title:"藍楹花下的我",
-    desc:"手繪圖 02" },
-
-  { type:"drive", id:"1Zi0ybt1PRtQZxxNHLmdhSmgz4wNo9eHC", tag:"繪圖",
-    cover:"https://drive.google.com/thumbnail?id=1Zi0ybt1PRtQZxxNHLmdhSmgz4wNo9eHC&sz=w800",
-    ratio:"3/4",
-    title:"直播間的我",
-    desc:"手繪圖 03" },
 
   { type:"drive", id:"15qNZodjqV9Bpkkkn3tLu75h5xqRceHX8", tag:"繪圖",
     cover:"https://drive.google.com/thumbnail?id=15qNZodjqV9Bpkkkn3tLu75h5xqRceHX8&sz=w800",
     ratio:"3/4",
-    title:"賣萌的我",
+    title:"求求拉",
+    desc:"手繪圖 02" },
+
+  { type:"drive", id:"1pexvbQyTp21f7gZ8XBTPbBqSqZCO30E8", tag:"繪圖",
+    cover:"https://drive.google.com/thumbnail?id=1pexvbQyTp21f7gZ8XBTPbBqSqZCO30E8&sz=w800",
+    ratio:"3/4",
+    title:"藍楹花",
+    desc:"手繪圖 03" },
+
+  { type:"drive", id:"1Zi0ybt1PRtQZxxNHLmdhSmgz4wNo9eHC", tag:"繪圖",
+    cover:"https://drive.google.com/thumbnail?id=1Zi0ybt1PRtQZxxNHLmdhSmgz4wNo9eHC&sz=w800",
+    ratio:"3/4",
+    title:"直播間",
     desc:"手繪圖 04" },
+
 
   { type:"yt", id:"J10Kq-DBK7I", tag:"模擬開台",
     title:"RUKIMIN's Disappointing Adventure",
     desc:"模擬未來開台遊玩遊戲的畫面、效果" },
-    
+
   { type:"yt", id:"1ZcLYcLUhZ8", tag:"其他",
     title:"面試官請小心，這個人會丟斧頭",
     desc:"隱藏技能大公開：跳舞 × 丟斧頭" },
@@ -89,6 +90,9 @@ const VIDEOS = [
   { type:"pdf", src:"Chuncheng_Liao_Resume.pdf", cover:"cv.jpg", tag:"其他",
     title:"個人履歷",
     desc:"學經歷與工作經驗，點開可直接翻閱。" },
+
+
+
 ];
 
 
