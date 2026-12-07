@@ -16,6 +16,8 @@
    ratio: 播放視窗的比例（選填）。沒填的話影片是 16/9、PDF 是 3/4，
           直式的圖片可以填 "3/4"
    tag:   分類名稱，上面的分類按鈕會自動長出來
+   ver:   YouTube 縮圖版本（選填）。在 YouTube 換了封面、網頁卻還是舊圖，
+          就加上 ver:2，之後再換就改 3、4⋯
    ========================================================= */
 const VIDEOS = [
   { type:"yt", id:"9EDGN0qlvYQ", tag:"自我介紹",
@@ -26,7 +28,7 @@ const VIDEOS = [
     title:"自我介紹 - 本音 - 02",
     desc:"開台方向" },
 
-  { type:"yt", id:"Y9oftrjERn0", tag:"遊戲",
+  { type:"yt", id:"Y9oftrjERn0", tag:"遊戲", ver:2,
     title:"Valorant 搞笑日常",
     desc:"外掛爭議、左右不分、隊友崩潰" },
 
@@ -162,7 +164,8 @@ function thumb(v){
   if (v.cover) return `<img class="fit" src="${v.cover}" alt="" loading="lazy"
            onerror="this.outerHTML='&lt;div class=&quot;fallback&quot;&gt;&lt;/div&gt;'">`;
   if (v.type !== "yt") return `<div class="fallback"></div>`;
-  return `<img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy"
+  // ver：換過 YouTube 封面就把數字 +1，網址變了瀏覽器才會抓新圖
+  return `<img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg${v.ver ? `?v=${v.ver}` : ""}" alt="" loading="lazy"
            onerror="this.outerHTML='&lt;div class=&quot;fallback&quot;&gt;&lt;/div&gt;'">`;
 }
 
